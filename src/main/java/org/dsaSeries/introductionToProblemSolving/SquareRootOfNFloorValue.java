@@ -9,9 +9,7 @@ public class SquareRootOfNFloorValue {
             int n = scan.nextInt();
             int sqrtVal = 0;
             for (int i = 1; i * i <= n; i++) {
-                if (sqrtVal < i) {
                     sqrtVal = i;
-                }
             }
             System.out.println("The sqrt of " + n + " is " + sqrtVal);
         } catch (Exception e) {

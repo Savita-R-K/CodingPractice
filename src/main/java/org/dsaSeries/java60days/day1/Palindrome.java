@@ -20,6 +20,7 @@ public class Palindrome {
             }
         }
         if (flag) {
+
             System.out.println("Is a palindrome");
         }else {
             System.out.println("Not a palindrome");
