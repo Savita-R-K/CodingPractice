@@ -1,7 +1,5 @@
 package org.dsaSeries.sorting;
 
-import java.sql.SQLOutput;
-
 public class StringBuilderEg {
     public static void main(String[] args) {
         StringBuilder sb1 = new StringBuilder();
@@ -56,7 +54,6 @@ public class StringBuilderEg {
         System.out.println("sb3 converted to String - \nsb3 = "+ sb3.getClass()+ "\nstr = "+str.getClass());
         String str2= sb3.substring(2);
         System.out.println(str2);
-
 
     }
 }
