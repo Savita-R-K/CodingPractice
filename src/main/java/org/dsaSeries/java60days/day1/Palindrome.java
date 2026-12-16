@@ -11,6 +11,7 @@ public class Palindrome {
         System.out.println(sb.toString().equals(str));
 
         //approach 2
+
         int len = str.length();
         boolean flag = true;
         for (int i = 0, j = len - 1; i < j; i++, j--) {

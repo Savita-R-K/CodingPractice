@@ -11,11 +11,5 @@ public class FindMissingNumberInSeries {
         }
         System.out.println(sum-origSum);
 
-//        String str1="JAVA";
-//        String str2="";
-//        for(int i=0;i<str1.length();i++){
-//            str2=str2+str1.charAt(i);
-//        }
-//        System.out.println(str2);
     }
 }

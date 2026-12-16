@@ -1,12 +1,13 @@
 package org.dsaSeries.introductionToProblemSolving;
 
-import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
 public class FirstNonRepeatingCharacter {
 
     public static void main(String[] args) {
-        String str="Swiss";
-        HashMap<Character,Integer> map=new HashMap<>();
+        String str="Swiss".toLowerCase();
+        Map<Character,Integer> map=new LinkedHashMap<>();
         for(char c:str.toCharArray()){
             map.put(c, map.getOrDefault(c,0)+1);
         }
@@ -16,6 +17,7 @@ public class FirstNonRepeatingCharacter {
                 break;
             }
         }
+
     }
 
 //    public static void main(String[] args) {

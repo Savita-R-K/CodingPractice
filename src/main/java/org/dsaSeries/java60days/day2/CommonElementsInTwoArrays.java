@@ -14,8 +14,8 @@ import java.util.Set;
 //Rotate an array.
 public class CommonElementsInTwoArrays {
     public static void main(String[] args) {
-        int[] arr1 = {1, 2, 3, 4, 5};
-        int[] arr2 = {3, 4, 5, 6, 7};
+        int[] arr1 = {1, 2, 3, 4, 4, 5};
+        int[] arr2 = {3, 3, 4, 5, 6, 7};
 //        ArrayList<Integer> al1=new ArrayList<>();
 //        for(int i:arr1){
 //            al1.add(i);
@@ -28,13 +28,17 @@ public class CommonElementsInTwoArrays {
 //        System.out.println(al1);
 //
         Set<Integer> set1=new LinkedHashSet<>();
+        Set<Integer> set2=new LinkedHashSet<>();
         for(int i:arr1){
             set1.add(i);
         }
         for(int i:arr2){
-            if(!set1.add(i)){
-                System.out.println(i);
+            if(set1.contains(i)){
+                set2.add(i);
             }
+        }
+        for(int i :set2){
+            System.out.println(i);
         }
 
     }
